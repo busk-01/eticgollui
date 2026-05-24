@@ -1,0 +1,6 @@
+{
+  "name": "ETICGO",
+  "description": "Agencia de viajes éticos y sostenibles. Conecta con el mundo de forma responsable y auténtica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
